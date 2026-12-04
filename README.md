@@ -267,17 +267,6 @@ Proyek ini dikembangkan oleh kelompok mahasiswa D4 Teknik Informatika Multimedia
 | Nurhadiyah Az-Zahra    | Pembuatan karya NFT original dan pengujian fitur aplikasi             |
 | Rahmat Dwi Wahyono     | Pengembangan fitur deskripsi karya menggunakan Gemini LLM             |
 
-## 12. Informasi Tambahan
-
-**Repository GitHub:**  
-[Masukkan tautan repository]
-
-**Aplikasi Online:**  
-[Masukkan tautan aplikasi jika sudah tersedia]
-
-**Dokumentasi Proyek:**  
-Lihat folder dokumentasi dan laporan akhir proyek.
-
 ---
 
 © 2026 Galeri Karya Multimedia (GKM)  
